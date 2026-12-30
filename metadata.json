@@ -1,0 +1,6 @@
+{
+  "name": "Krishi Mithra",
+  "description": "Smart farm planning, weather, mandi prices, soil guidance, disease lab preview, and schemes workspace for Karnataka farmers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
